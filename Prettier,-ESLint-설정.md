@@ -19,7 +19,7 @@
 
 ### extend
 
-```json
+```ts
   "extends": [
     "eslint:recommended",
     "plugin:react/recommended",
@@ -29,7 +29,7 @@
   ],
 ```
 
-```json
+```ts
 "react/button-has-type": "error", // 버튼에 type 속성 사용
 "react/no-unused-prop-types": "error", // 모든 props를 사용
 "react/jsx-pascal-case": "error", // jsx 파스칼 케이스
