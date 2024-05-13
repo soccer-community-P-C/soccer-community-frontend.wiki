@@ -1,5 +1,5 @@
 # [해외축구 커뮤니티🦋 HOME](https://github.com/soccer-community-P-C/soccer-community-frontend/wiki)
-### [🎨 컨벤션]()
+### [🎨 컨벤션](https://github.com/soccer-community-P-C/soccer-community-frontend/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 ### [🈯 Prettier, ESLint 설정]()
 ### [📦 디렉토리 구조]()
 ### [📏 GitHub 규칙]()
