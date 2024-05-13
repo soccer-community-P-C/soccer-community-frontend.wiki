@@ -2,4 +2,4 @@
 ### [🎨 컨벤션](https://github.com/soccer-community-P-C/soccer-community-frontend/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 ### [🈯 Prettier, ESLint 설정](https://github.com/soccer-community-P-C/soccer-community-frontend/wiki/Prettier,-ESLint-%EC%84%A4%EC%A0%95)
 ### [📦 디렉토리 구조]()
-### [📏 GitHub 규칙]()
+### [📏 GitHub 규칙](https://github.com/soccer-community-P-C/soccer-community-frontend/wiki/GitHub-%EA%B7%9C%EC%B9%99)
